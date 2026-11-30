@@ -134,10 +134,17 @@ const About: FunctionalComponent<RoutableProps> = () => {
                 <li>
                   Addons that fail to be picked up by the scanner will not be
                   verified. The scanner will successfully find all addons that
-                  follow the official Meteor Addon Template, If your addon
-                  deviates from the structure of that template and is not picked
-                  up by the scanner it will not be verified and you will not
-                  receive support fixing the issue.
+                  follow the official{" "}
+                  <a
+                    href="https://github.com/MeteorDevelopment/meteor-addon-template"
+                    target="_blank"
+                    class="text-purple-300 font-medium cursor-pointer hover:text-purple-400 transition-all ease-in-out duration-300"
+                  >
+                    Meteor Addon Template
+                  </a>
+                  , If your addon deviates from the structure of that template
+                  and is not picked up by the scanner it will not be verified
+                  and you will not receive support fixing the issue.
                 </li>
               </ul>
             </article>
